@@ -31,12 +31,15 @@ This was also used in tandem with a weight factor applied to each edge that corr
 Overall my results for the algorithm were very promising. Initially without applying weights the algorithm did a sufficient job of coloring related nodes with similar shades, which indicated to me that it successfully identified shared communities. This was reconfirmed when I examined the results against my own personal understanding of the relationships. This initial graph can be seen below.
 
 In this instance I generated the K-Cliques using a k-size of 4.
+
 ![](https://scontent.fyyc3-1.fna.fbcdn.net/v/t1.0-9/95017695_1971573072987593_8617156936535638016_n.png?_nc_cat=110&_nc_sid=8024bb&_nc_ohc=FEWjDEcXGZQAX8MubCx&_nc_ht=scontent.fyyc3-1.fna&oh=e07011d4766a1109ffde205e7c052021&oe=5ED3F8D1)
+
 Fig 2. Without Weights
 
-	Though this was sufficient in identifying shared sub communities it did little to indicate closer bonds between individual nodes and how that might influence their shared communities. To test this I added the weight factor that linearly trended to their number of historic interactions, so two people who interacted 30 times would share an edge of weight 30. The results of this can be seen below in Fig 4. These results were able to confirm my hypothesis that adding edge weights would define communities more strongly. As can be seen in Fig. 4 the introduction of weighted edges allowed for the communities to more closely cluster revealing underlying structure.
+Though this was sufficient in identifying shared sub communities it did little to indicate closer bonds between individual nodes and how that might influence their shared communities. To test this I added the weight factor that linearly trended to their number of historic interactions, so two people who interacted 30 times would share an edge of weight 30. The results of this can be seen below in Fig 4. These results were able to confirm my hypothesis that adding edge weights would define communities more strongly. As can be seen in Fig. 4 the introduction of weighted edges allowed for the communities to more closely cluster revealing underlying structure.
 
 For instance I personally know that nodes 1,2 and 3 are all roommates hence the close clustering due to heavy weighted edges from constant interactions. This was a substructure that was not clearly visible without the weights as nodes 4 and 5 looked as if they could have also been roommates. SImilarly nodes 4 and 10 are roommates along with 6 and 9. All these sub structures among the wider network would have been easily missed without the weights but become fairly evident with them applied.
+
 ![](https://scontent.fyyc3-1.fna.fbcdn.net/v/t1.0-9/95044232_1971573149654252_2596445813630566400_n.png?_nc_cat=101&_nc_sid=8024bb&_nc_ohc=Z1a3poC5ahAAX_7jiJP&_nc_ht=scontent.fyyc3-1.fna&oh=f805880382eedb658c398e6b75e6b867&oe=5ED41C6A)
 
 Fig 3. With Weight
